@@ -13,3 +13,12 @@ users.pkl
 .vscode/
 .venv/
 
+/saves/private
+/static/
+/static/
+*.pkl
+*.apk
+*.kt
+*.jks
+
+/static

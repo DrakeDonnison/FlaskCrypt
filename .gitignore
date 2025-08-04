@@ -22,3 +22,7 @@ users.pkl
 *.jks
 
 /static
+AndroidAPKUnsignedSetup.txt
+
+.idsig
+.sha256
